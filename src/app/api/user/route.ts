@@ -34,7 +34,7 @@ export const PUT = async(req: Request) => {
         })
 
         return NextResponse.json(updateUser)
-    }catch(err){
+    }catch{
         return NextResponse.json({error: 'Error updating user'}, {status: 500})
     }
 }
