@@ -6,4 +6,4 @@ export default function UserPage() {
       <h1 className="text-xl font-semibold">User Page</h1>
     </div>
   );
-}"use client"
+}
