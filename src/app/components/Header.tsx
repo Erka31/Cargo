@@ -51,8 +51,9 @@ export const Header = () => {
         <div className="flex items-center">
           <div className="flex items-center border-2 border-black rounded-md w-[650px]">
             <Dialog open={isOpen} onOpenChange={setIsOpen}>
-              <DialogTrigger>
+              <DialogTrigger asChild>
                 <button
+                  type="button"
                   className="flex items-center gap-2 bg-[#eff3f6] px-4 py-2 text-sm rounded-sm h-[43px]"
                   onClick={() => setIsOpen(true)}
                 >
@@ -74,8 +75,8 @@ export const Header = () => {
                 <DialogHeader>
                   <DialogTitle>Edit Profile</DialogTitle>
                   <DialogDescription>
-                    Make changes to your profile here. Click save when you're
-                    done.
+                    Make changes to your profile here. Click save when
+                    you&apos;re done.
                   </DialogDescription>
                 </DialogHeader>
                 <div className="grid gap-4 py-4">
@@ -101,7 +102,7 @@ export const Header = () => {
                   </div>
                 </div>
                 <div className="flex justify-end">
-                  <button>Save</button>
+                  <button type="button">Save</button>
                 </div>
               </DialogContent>
             </Dialog>
@@ -111,7 +112,10 @@ export const Header = () => {
               placeholder="Барааны нэр, зарын дугаар, түлхүүр үг, утасны дугаараар хайлт хийх боломжтой."
             />
 
-            <button className="bg-black text-white rounded-r-sm w-[120px] h-[43px] flex justify-center items-center p-4 transition-transform hover:bg-gray-800">
+            <button
+              type="button"
+              className="bg-black text-white rounded-r-sm w-[120px] h-[43px] flex justify-center items-center p-4 transition-transform hover:bg-gray-800"
+            >
               <Search color="white" />
             </button>
           </div>
@@ -119,7 +123,10 @@ export const Header = () => {
 
         <div className="flex p-2 gap-[15px]">
           <div className="relative flex flex-col items-center group">
-            <button className="shadow-md rounded-3xl bg-[#eeeff7] w-10 h-10 flex justify-center items-center transition-transform transform hover:scale-125 hover:bg-[#d2e4f7]">
+            <button
+              type="button"
+              className="shadow-md rounded-3xl bg-[#eeeff7] w-10 h-10 flex justify-center items-center transition-transform transform hover:scale-125 hover:bg-[#d2e4f7]"
+            >
               <ShoppingCart />
             </button>
             <span className="absolute bottom-[-2rem] text-xs bg-gray-800 text-white px-2 py-1 rounded-md opacity-0 transition-opacity group-hover:opacity-100 font-semibold">
@@ -128,7 +135,10 @@ export const Header = () => {
           </div>
 
           <div className="relative flex flex-col items-center group">
-            <button className="shadow-md rounded-3xl bg-[#eeeff7] w-10 h-10 flex justify-center items-center transition-transform transform hover:scale-125 hover:bg-[#d2e4f7]">
+            <button
+              type="button"
+              className="shadow-md rounded-3xl bg-[#eeeff7] w-10 h-10 flex justify-center items-center transition-transform transform hover:scale-125 hover:bg-[#d2e4f7]"
+            >
               <User />
             </button>
             <span className="absolute bottom-[-2rem] text-xs bg-gray-800 text-white px-2 py-1 rounded-md opacity-0 transition-opacity group-hover:opacity-100 font-semibold">
@@ -137,7 +147,10 @@ export const Header = () => {
           </div>
 
           <div className="relative flex flex-col items-center group">
-            <button className="shadow-md rounded-3xl bg-[#eeeff7] w-10 h-10 flex justify-center items-center transition-transform transform hover:scale-125 hover:bg-[#d2e4f7]">
+            <button
+              type="button"
+              className="shadow-md rounded-3xl bg-[#eeeff7] w-10 h-10 flex justify-center items-center transition-transform transform hover:scale-125 hover:bg-[#d2e4f7]"
+            >
               <Camera />
             </button>
             <span className="absolute bottom-[-3rem] text-xs bg-gray-800 text-white px-2 py-1 rounded-md opacity-0 transition-opacity group-hover:opacity-100 font-semibold">
